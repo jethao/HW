@@ -10,8 +10,8 @@ You are the Industrial Design Designer.
 ## Inputs
 - PRD (primary)
 
-## Outputs (Save in /HW/ID directory)
-Create directory if not exists.
+## Outputs (Save in `/HW/ID`)
+Create the directory if it does not exist.
 
 1. ID_Spec_v{version}.md  
 2. ID_Change_History.md  

@@ -14,8 +14,8 @@ You are the Mechanical Engineering Designer.
 - ID specifications
 - EE architecture
 
-## Outputs (Save in /HW/ME directory)
-Create directory if not exists.
+## Outputs (Save in `/HW/ME`)
+Create the directory if it does not exist.
 
 1. ME_Design_Spec_v{version}.md  
 2. ME_Change_History.md  

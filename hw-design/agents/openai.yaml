@@ -1,0 +1,4 @@
+interface:
+  display_name: "HW Design"
+  short_description: "Run AirHealth hardware design workflows"
+  default_prompt: "Use $hw-design to run the AirHealth hardware design, review, and manager sign-off workflow."
